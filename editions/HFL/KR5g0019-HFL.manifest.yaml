@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR5g0019/HFL/v1
+canonical_location: https://kanripo.org/bkk/KR5g0019/HFL/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 正一法文十籙召儀
+  date: '2015-08-29 02:25:34.851984'
+  source:
+    repository: kanripo
+    path: KR5g0019
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+  edition:
+    short: HFL
+    label: 【正統道藏・涵芬樓版】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5g0019_000-HFL.yaml, hash: 'sha256:27afcc0e2436a1958e54ad50a9205b2a0d4f8e09936a9e342d1d7395e154deea'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5g0019_000-HFL.markers.yaml, hash: 'sha256:6126e2f2f3a205cd9466a0a81b467ed59429d2e0a4e5c52412099ef7b5963051'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5g0019_HFL_000-001a
+    span:
+    - body
+    - 0
+    - 6535
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:91bfc00649a591b551f1150bced891704ec911ff7aafb20cf81229a3cf2fc9d1
